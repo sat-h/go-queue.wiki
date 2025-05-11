@@ -56,5 +56,3 @@ This function:
       - It automatically cancels the context
       - That means: ctx.Done() will be closed
 
-## :question: Q4. 
-:question: 
