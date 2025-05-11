@@ -32,6 +32,7 @@ The poll function in the Worker struct accepts a channel jobs as a parameter, bu
 
 In Go, channels are reference types, so they are inherently passed by reference. This means you do not need to explicitly pass a channel as a pointer (e.g., *chan job.Job) unless you need to reassign the channel itself within the function. In this case, the function only uses the channel for sending jobs, so passing it as chan<- job.Job is appropriate and idiomatic.
 
+<br>
 ## :question: Q2. What would happen if w.poll is not run as a goroutine?
 
 ### :bulb: A2. 
@@ -40,11 +41,13 @@ The poll function would block the execution of the subsequent code in the Start 
 
 If poll is not run as a goroutine, the for loop in it will never break unless the context receives a cancel.
 
+<br>
 ## :question: Q3. Explain ```if err == redis.Nil```
 ### :bulb: A3.
 The w.Queue.Dequeue(ctx) method attempts to remove and retrieve a job from the Redis queue.
 If the queue is empty, Dequeue returns the redis.Nil error, which is a special error indicating that there is no data to retrieve.
 
-## :question: Q3. Does ```w.Queue.Dequeue(ctx)``` dequeue a single job at a time?
+<br>
+## :question: Q4. Does ```w.Queue.Dequeue(ctx)``` dequeue a single job at a time?
 
-### :bulb: A4. Yes, under the hood redis.Dequeue, the LPop command is executed, which removes and retrieves the first element from a list stored at a specific key. It operates on a first-in, first-out (FIFO) basis, making it a natural choice for queue-like behavior.
+### :bulb: A4. Yes, under the hood of redis.Dequeue, the LPop command is executed, which removes and retrieves the first element from a list stored at a specific key. It operates on a first-in, first-out (FIFO) basis, making it a natural choice for queue-like behavior.
