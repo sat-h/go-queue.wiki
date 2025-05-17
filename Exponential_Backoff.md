@@ -18,7 +18,7 @@ func (w *Worker) handleJob(ctx context.Context, j job.Job) {
 
 ## Q1 What types of failures is exponential backoff most effective for?
 
-## A. 
+## A.
 Exponential backoff is highly effective for handling temporary, self-healing issues where retrying with progressively longer delays increases the chance of success without overwhelming the system. It works well in scenarios such as:
 
 * Network Issues: Temporary disruptions like packet loss or DNS delays.
