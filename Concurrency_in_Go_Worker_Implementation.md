@@ -32,7 +32,7 @@ The poll function in the Worker struct accepts a channel jobs as a parameter, bu
 
 In Go, channels are reference types, so they are inherently passed by reference. This means you do not need to explicitly pass a channel as a pointer (e.g., *chan job.Job) unless you need to reassign the channel itself within the function. In this case, the function only uses the channel for sending jobs, so passing it as chan<- job.Job is appropriate and idiomatic.
 
-<br>
+
 ## :question: Q2. What would happen if w.poll is not run as a goroutine?
 
 ### :bulb: A2. 
