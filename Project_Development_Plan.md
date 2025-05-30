@@ -107,3 +107,22 @@
 - Add tracing with `OpenTelemetry`
 
 **Outcome:** Observability stack in place for monitoring and debugging.
+
+---
+
+## 🛡️ Phase 7: High Availability & Fault Tolerance
+
+### Goals
+- Ensure the system remains operational during node or pod failures.
+- Validate horizontal scaling with multiple worker/API replicas.
+- Test failover and recovery.
+
+### Tasks
+- Deploy >1 replica for API and Worker in Kubernetes (using Deployments).
+- Use Redis in cluster mode or managed HA Redis (if self-hosted, run with sentinel).
+- Simulate pod/node failures and verify no job loss or downtime.
+- Document recovery time and system behavior during failures.
+- Test for job deduplication and at-least-once delivery guarantees.
+
+### Outcome
+- System demonstrated to be highly available, with documented failover and recovery.
