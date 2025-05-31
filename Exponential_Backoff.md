@@ -32,3 +32,6 @@ Exponential backoff is highly effective for handling temporary, self-healing iss
 
 * Persistent Failures: Issues that are not transient (e.g., configuration errors or missing resources).
 * Critical Failures: Problems needing immediate intervention (e.g., system crashes or data corruption).
+
+> **Additional Note:**  
+> Circuit breakers and dead letter queues are effective patterns for handling failure types where exponential backoff is less effective—particularly persistent or critical failures.

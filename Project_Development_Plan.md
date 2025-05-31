@@ -50,9 +50,9 @@
 
 **Tasks:**
 
-- Use a library like `sony/gobreaker` for circuit breaking.
+- Use a library like `sony/gobreaker` for circuit breaking. (**deferring to post-MVP**)
 - Add timeout to job execution with `context.WithTimeout`.
-- Store job failures in a dead-letter queue (Redis list).
+- Store job failures in a dead-letter queue (Redis list).  (**deferring to post-MVP**)
 
 **Outcome:** System gracefully handles failure scenarios with observability.
 
