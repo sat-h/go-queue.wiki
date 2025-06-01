@@ -41,7 +41,7 @@
 
 ---
 
-### 🔒 Phase 3: Add Resilience Patterns 
+### 🔒 Phase 3: Add Resilience Patterns (_**deferring to post-MVP**_)
 
 **Goals:**
 
@@ -50,9 +50,9 @@
 
 **Tasks:**
 
-- Use a library like `sony/gobreaker` for circuit breaking. (**deferring to post-MVP**)
+- Use a library like `sony/gobreaker` for circuit breaking. 
 - Add timeout to job execution with `context.WithTimeout`.
-- Store job failures in a dead-letter queue (Redis list).  (**deferring to post-MVP**)
+- Store job failures in a dead-letter queue (Redis list).  
 
 **Outcome:** System gracefully handles failure scenarios with observability.
 

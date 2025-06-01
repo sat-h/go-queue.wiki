@@ -1,0 +1,3 @@
+## Choosing the Right Mocking Strategy for Unit Testing Worker Dependencies
+
+When unit testing components that depend on job.Queue (such as the Worker), I considered two mocking strategies: using testify/mock to mock the Queue interface directly, or using redismock to mock the underlying Redis client.  Since the actual Queue implementation is already tested in queue_test.go with redismock, it is sufficient and more appropriate to use testify/mock for unit tests of higher-level components like Worker. This approach keeps the tests focused, fast, and isolated from Redis internals, ensuring that only the logic of the component under test is verified.
