@@ -6,6 +6,25 @@ Build a fault-tolerant, **highly available**, and scalable job queue and worker 
 
 ---
 
+## System Architecture Overview
+
+```mermaid
+flowchart LR
+    Client((Client))
+    API([API Pod])
+    Redis[(Redis Pod)]
+    Worker([Worker Pod])
+
+    Client -- "Submit Job" --> API
+    API -- "Enqueue Job" --> Redis
+    Worker -- "Dequeue & Process Job" --> Redis
+    Worker -- "Job Result / Log" --> Worker
+```
+
+---
+
+---
+
 ## Core Technologies
 
 - **Go (Golang)**
