@@ -110,6 +110,27 @@
 
 ---
 
+### 🚀 Phase 6.5: Cloud Deployment (GCP) 
+
+**Goals:**
+
+- Deploy the go-queue system on Google Cloud Platform.
+- Learn cloud deployment patterns and best practices.
+- Prepare infrastructure for production-like environment.
+
+**Tasks:**
+
+- Set up GCP project and configure Google Kubernetes Engine (GKE).
+- Adapt existing Kubernetes manifests for GCP environment.
+- Configure Container Registry for storing Docker images.
+- Set up cloud-based observability with Cloud Monitoring and Cloud Logging.
+- Document deployment process and architecture.
+- Test system performance and reliability in cloud environment.
+
+**Outcome:** System successfully deployed and running on GCP Kubernetes Engine with cloud-native integrations.
+
+---
+
 ### 🛡️ Phase 7: High Availability & Fault Tolerance
 
 **Goals:**
